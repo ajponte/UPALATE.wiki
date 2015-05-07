@@ -1,2 +1,2 @@
 Welcome to the UPALATE wiki!
-![](https://flic.kr/p/stShxq)
+![](http://i.imgur.com/Anc3eGl.png)
